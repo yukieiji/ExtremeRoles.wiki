@@ -1,0 +1,6 @@
+* [[ロール/Role]]
+ * [[ソロ/Solo]]
+  * [[クルー/Crew]]
+  * [[インポスター/Impostor]]
+  * [[ニュートラル/Neutral]]
+ * [[コンビネーション/Combination]]
