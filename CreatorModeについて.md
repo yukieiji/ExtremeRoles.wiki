@@ -1,0 +1,11 @@
+Extreme SkinsにはCreatorModeというスキン製作者向けのモードを搭載しています
+## CreatorModeとは
+- スキンデータのチェックと再ダウンロードを無効化することで起動時間を高速化します
+  - これによってスキン製作者は素早くAmongUsを起動でき、スキンを素早くテストできます
+- 新しい色のテストも出来るのでスキンに合った新しい色を追加することが出来ます
+
+## CreatorModeの有効化方法
+1. AmongUs.exeのあるフォルダを開く
+2. その中のBepInExフォルダ内configを開く
+3. me.yukieiji.extremeskins.cfgをメモ帳等で開く
+4. 開いたメモ帳の中の「CreatorMode」のfalseをtrueに変更する
