@@ -1,7 +1,7 @@
 Welcome to the ExtremeRoles wiki!<br>
 <br>
 Extreme RolesはAmongUsの上級者(初心者)向けのロール追加MODです。特徴として以下があります<br>
-* 第三陣営「ニュートラル」の追加
+* 第三陣営「ニュートラル」と幽霊役職の追加
 * AmongUs公式役職とMODの役職の併用可能
 * すべてのMOD役職が複数人アサイン可能
 * すべての役職に対して、細かい設定(視界、視界効果、キルクールなど)が可能
