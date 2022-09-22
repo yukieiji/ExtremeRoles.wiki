@@ -6,6 +6,6 @@ Extreme SkinsにはCreatorModeというスキン製作者向けのモードを�
 
 ## CreatorModeの有効化方法
 1. AmongUs.exeのあるフォルダを開く
-2. その中のBepInExフォルダ内configを開く
+2. その中のBepInExフォルダ内configを開く((AmongUsのあるフォルダ/BepInEx/config))
 3. me.yukieiji.extremeskins.cfgをメモ帳等で開く
-4. 開いたメモ帳の中の「CreatorMode」のfalseをtrueに変更する
+4. 開いたメモ帳の中の「CreatorMode」(8行目付近)のfalseをtrueに変更する
