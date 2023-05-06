@@ -5,9 +5,11 @@
   - ここで使用しているキャラはVOICEVOXより
 
 ## 設定コマンド
-- /ExtremeVoiceEngine VOICEVOX, /eve vv
+- /ExtremeVoiceEngine VOICEVOX
+- /eve vv
   - コマンドのヘルプが見れます
-- /ExtremeVoiceEngine VOICEVOX --char キャラ名 --style スタイル名 --volume ボリューム(数値) --speed スピード(数値), /eve vv -c キャラ名 -s スタイル名 --volume ボリューム(数値) --speed スピード(数値)
+- /ExtremeVoiceEngine VOICEVOX --char キャラ名 --style スタイル名 --volume ボリューム(数値) --speed スピード(数値)
+- /eve vv -c キャラ名 -s スタイル名 --volume ボリューム(数値) --speed スピード(数値)
   - 読み上げに使うキャラやスタイルを設定するコマンドです
   - 各種値は省略可能で省略した場合は現在設定されている値を使用します
   - 使用例：
