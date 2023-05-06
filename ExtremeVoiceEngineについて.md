@@ -10,6 +10,7 @@
   - エンジン名一覧
     - VOICEVOX (省略系として「vv」等が使用できます)
       - VOICEVOXを使った読み上げを使用します
+      - VOICEVOXの読み上げエンジンの設定は[こちら](https://github.com/yukieiji/ExtremeRoles/wiki/%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%EF%BC%9AVOICEVOX)を確認して下さい
   - エンジン名を「NONE」とすると読み上げを無効化します
 
 ## 対応合成音声ソフト(今後も対応していきます)
