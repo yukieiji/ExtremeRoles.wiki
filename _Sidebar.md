@@ -108,5 +108,5 @@
 ## 開発者向け
 - [[役職実装方法]]
 - [[役職のインターフェースについて]]
-- [[Rest API]]
+- [[REST API]]
   - [[Extreme Skins Creator Mode APIs]]
