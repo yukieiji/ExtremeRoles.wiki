@@ -13,8 +13,8 @@
   "type": "object",
   "properties": {
     "IsMeeting" : {
-        "type": "bool",
-    }
+      "type": "bool",
+    },
     "AllChat" : [
       "type": "array",
       "Items": {
