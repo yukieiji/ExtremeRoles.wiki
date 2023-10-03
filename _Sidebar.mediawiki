@@ -9,7 +9,7 @@
 
 <div style="padding-left: 20px;">
 <details>
-<summary> * [[ゲームオプション]]</summary>
+<summary>[[ゲームオプション]]</summary>
  * [[乱数生成器について]]
 
 </details>
