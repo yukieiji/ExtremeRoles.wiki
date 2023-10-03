@@ -9,8 +9,8 @@
 
 <details>
 
-&nbsp; <summary>* [[ゲームオプション]]</summary>
-&nbsp;&nbsp; * [[乱数生成器について]]
+<summary>* [[ゲームオプション]]</summary>
+ * [[乱数生成器について]]
 
 </details>
 
