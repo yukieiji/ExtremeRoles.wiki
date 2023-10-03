@@ -1,3 +1,6 @@
+# このWIKIはメンテされていません新しいWIKIへどうぞ => [https://yukieiji.github.io/ExtremeRoles.Docs/](https://yukieiji.github.io/ExtremeRoles.Docs/)
+
+
 Welcome to the ExtremeRoles wiki!<br>
 <br>
 Extreme RolesはAmongUsの上級者(初心者)向けのロール追加MODです。特徴として以下があります<br>
