@@ -6,12 +6,11 @@
 <summary><H2>オプション周り</H2></summary>
 
 * [[クライアントオプション]]
-* [[ゲームオプション]]
 
 <details>
 
-<span style="margin-right: 1em;"></span><summary>* [[ゲームオプション]]</summary>
-<span style="margin-right: 2em;"></span> * [[乱数生成器について]]
+&nbsp; <summary>* [[ゲームオプション]]</summary>
+&nbsp;&nbsp; * [[乱数生成器について]]
 
 </details>
 
