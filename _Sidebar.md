@@ -7,11 +7,13 @@
 
 * [[クライアントオプション]]
 
-<div style="margin-left: 100px;"><details>
+<div style="margin-left: 20px;">
+<details>
 <summary> * [[ゲームオプション]]</summary>
  * [[乱数生成器について]]
 
 </details>
+</div>
 
 </details>
 
