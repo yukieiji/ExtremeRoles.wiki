@@ -3,15 +3,15 @@
 * [[キーバインド]]
 
 <details>
-<summary>## オプション周り</summary>
+<summary><H2>オプション周り</H2></summary>
 
 * [[クライアントオプション]]
 * [[ゲームオプション]]
 
 <details>
-<summary>内側の折りたたみ</summary>
 
-ここに内側の折りたたみのコンテンツを追加します。
+<span style="margin-right: 1em;"></span><summary>* [[ゲームオプション]]</summary>
+<span style="margin-right: 2em;"></span> * [[乱数生成器について]]
 
 </details>
 
