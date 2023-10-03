@@ -2,22 +2,6 @@
 * [[導入方法]]
 * [[キーバインド]]
 
-<details>
-<summary><H2>オプション周り</H2></summary>
-
-* [[クライアントオプション]]
-
-<div style="padding-left: 20px;">
-<details>
-<summary>[[ゲームオプション]]</summary>
- * [[乱数生成器について]]
-
-</details>
-</div>
-
-</details>
-
-# 旧セクション
 ## オプション周り
 * [[クライアントオプション]]
 * [[ゲームオプション]]
