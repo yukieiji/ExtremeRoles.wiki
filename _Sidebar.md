@@ -7,9 +7,8 @@
 
 * [[クライアントオプション]]
 
-<details>
-
-<summary>* [[ゲームオプション]]</summary>
+<details style="margin-left: 20px;">
+<summary> * [[ゲームオプション]]</summary>
  * [[乱数生成器について]]
 
 </details>
